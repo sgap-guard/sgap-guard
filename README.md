@@ -1,6 +1,6 @@
 ### Person
 
-Hello, I'm Liu Jiain, also sgap.
+Hello, I'm Liu Jialin, also sgap.
 
 Currently a student at Harbin University of Science and Technology, majoring in Computer Science and Technology, and Information Management and Information Systems. 
 
