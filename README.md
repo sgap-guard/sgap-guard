@@ -1,11 +1,35 @@
-# sgap-个人简介
+### Person
 
-### Hello,我是sgap
+Hello, I'm Liu Jiain, also sgap.
 
-WeChat/Telephone 18045623850
+Currently a student at Harbin University of Science and Technology, majoring in Computer Science and Technology, and Information Management and Information Systems. 
 
-QQ 2420606353
+I am passionate about AI and enjoy turning ideas into practical, sofeware testing.
 
-Email me at 18045623850@163.com
+### Operating System
 
-A　student　@　Wanbao　School of Wuchang City．
+Windows 11
+
+Deepin 25.2.0
+
+### IDE
+Microsoft Visual Studio 2026
+
+Microsoft Visual Studio Code
+
+Alibaba Qoder CN
+
+###  Personal Characteristics
+
+- Quick learner with a strong interest in new technologies
+- Detail-oriented and patient when debugging
+- Good at self-study and independent problem-solving
+- Open to teamwork and communication
+- Always willing to explore new fields and improve myself
+
+###  Contact
+
+- WeChat / Telephone: 13351802696
+- QQ: 2420606353
+- Email: 2420606353@qq.com
+- GitHub: https://github.com/sgap-guard
