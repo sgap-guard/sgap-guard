@@ -1,6 +1,6 @@
 ### Person
 
-Hello, I'm Liu Jialin, also sgap.
+Hello, I'm LiuJialin, also sgap.
 
 Currently a student at Harbin University of Science and Technology, majoring in Computer Science and Technology, and Information Management and Information Systems. 
 
@@ -17,7 +17,9 @@ Microsoft Visual Studio 2026
 
 Microsoft Visual Studio Code
 
-Alibaba Qoder CN
+Trae Code CN
+
+Trae Work CN
 
 ###  Personal Characteristics
 
@@ -33,3 +35,5 @@ Alibaba Qoder CN
 - QQ: 2420606353
 - Email: 2420606353@qq.com
 - GitHub: https://github.com/sgap-guard
+- Gitee:https://gitee.com/sgap_guard
+- GitCode:https://gitcode.com/sgap_guard
