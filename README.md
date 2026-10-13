@@ -13,13 +13,13 @@ Windows 11
 Deepin 25.2.0
 
 ### IDE
-Microsoft Visual Studio 2026
 
-Microsoft Visual Studio Code
-
-Trae Code CN
-
-Trae Work CN
+- Visual Studio 2026
+- Visual Studio Code
+- Trae Code CN
+- CLion
+- PyCharm
+- IntelliJ IDEA
 
 ###  Personal Characteristics
 
@@ -33,7 +33,7 @@ Trae Work CN
 
 - WeChat / Telephone: 13351802696
 - QQ: 2420606353
-- Email: 2420606353@qq.com
+- Email: 2420606353@qq.com and 2604090112@stu.hrbust.edu.cn
 - GitHub: https://github.com/sgap-guard
 - Gitee:https://gitee.com/sgap_guard
 - GitCode:https://gitcode.com/sgap_guard
